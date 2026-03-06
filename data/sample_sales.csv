@@ -1,0 +1,31 @@
+Order_ID,Product,Category,Quantity,Price,Customer_ID,Date,Region
+1001,Laptop,Electronics,1,899.99,C001,2024-01-15,North
+1002,Mouse,Accessories,2,25.50,C002,2024-01-16,South
+1003,Keyboard,Accessories,1,79.99,C001,2024-01-17,North
+1004,Monitor,Electronics,1,299.99,C003,2024-01-18,East
+1005,Headphones,Accessories,3,45.00,C004,2024-01-19,West
+1006,Laptop,Electronics,1,899.99,C005,2024-01-20,North
+1007,Webcam,Accessories,1,89.99,C002,2024-01-21,South
+1008,Desk Chair,Furniture,1,249.99,C006,2024-01-22,East
+1009,Standing Desk,Furniture,1,399.99,C007,2024-01-23,West
+1010,USB Cable,Accessories,5,12.99,C003,2024-01-24,East
+1011,Monitor,Electronics,2,299.99,C008,2024-01-25,North
+1012,Mouse Pad,Accessories,1,15.99,C004,2024-01-26,West
+1013,Laptop,Electronics,1,1299.99,C009,2024-01-27,South
+1014,Keyboard,Accessories,2,79.99,C005,2024-01-28,North
+1015,Headphones,Accessories,1,149.99,C010,2024-01-29,East
+1016,Webcam,Accessories,2,89.99,C001,2024-01-30,North
+1017,Monitor,Electronics,1,399.99,C006,2024-01-31,East
+1018,Desk Lamp,Furniture,3,34.99,C002,2024-02-01,South
+1019,Mouse,Accessories,1,45.00,C007,2024-02-02,West
+1020,Laptop Stand,Accessories,1,59.99,C008,2024-02-03,North
+1021,External SSD,Electronics,1,179.99,C009,2024-02-04,South
+1022,USB Hub,Accessories,2,29.99,C003,2024-02-05,East
+1023,Monitor,Electronics,1,499.99,C010,2024-02-06,East
+1024,Keyboard,Accessories,1,129.99,C004,2024-02-07,West
+1025,Headphones,Accessories,2,89.99,C005,2024-02-08,North
+1026,Desk Chair,Furniture,1,349.99,C001,2024-02-09,North
+1027,Mouse,Accessories,3,25.50,C006,2024-02-10,East
+1028,Laptop,Electronics,1,999.99,C002,2024-02-11,South
+1029,Webcam,Accessories,1,119.99,C007,2024-02-12,West
+1030,Monitor,Electronics,2,299.99,C008,2024-02-13,North
